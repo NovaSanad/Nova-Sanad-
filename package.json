@@ -1,0 +1,14 @@
+{
+  "name": "novasanad",
+  "version": "12.0.0",
+  "private": true,
+  "description": "Nova Sanad website with a conversational AI assistant that qualifies leads and hands them to WhatsApp",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "UNLICENSED"
+}
